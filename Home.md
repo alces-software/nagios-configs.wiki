@@ -14,7 +14,7 @@ Create a new branch:
 
 Update the token for the new branch
 
-    ./update_configs.sh TOKEN <new token>
+    ./update_configs.sh token <new token>
 
 Add the token to the config file in the Nagios server
 
